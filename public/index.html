@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Wise Way | Home of the West Powelton Steppers &amp; Drum Squad</title>
+<meta name="description" content="The Wise Way is a West Philadelphia 501(c)(3) nonprofit and the home of the West Powelton Steppers & Drum Squad. Since 1991, we have used drumming and stepping to give young people discipline, belonging and a path forward.">
+<meta property="og:title" content="The Wise Way">
+<meta property="og:description" content="The streets raised me, but the drumline saved me. Help us build a permanent home for West Philadelphia's youth.">
+<meta property="og:image" content="https://thewiseway.org/img/steppers-parade.jpg">
+<meta property="og:url" content="https://thewiseway.org">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#1747C9;--navy:#0B1D4F;--gold:#F5B800;--gold-soft:#FFE08A;--ink:#0E1424;--muted:#4A5468;--paper:#FFFFFF;--wash:#F3F6FD;}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.5px;line-height:1.05;text-transform:uppercase}
+h2{font-size:clamp(36px,5vw,58px);color:var(--navy)}
+.eyebrow{font-weight:800;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:var(--blue);margin-bottom:14px}
+.btn{display:inline-block;padding:15px 28px;border-radius:999px;font-weight:800;text-decoration:none;font-size:15px;letter-spacing:.3px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:var(--gold);color:var(--navy)}
+.btn-line{border:2px solid #fff;color:#fff}
+.btn-blue{background:var(--blue);color:#fff}
+
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(11,29,79,.94);backdrop-filter:blur(8px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:Anton,sans-serif;font-size:24px;color:#fff;text-decoration:none;letter-spacing:1px}
+.logo span{color:var(--gold)}
+.links{display:flex;gap:26px;align-items:center}
+.links a{color:#fff;text-decoration:none;font-weight:600;font-size:15px}
+.links a.btn{padding:10px 20px;font-size:14px}
+.menu{display:none;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:flex-end;color:#fff;padding:140px 0 90px;
+  background:linear-gradient(180deg,rgba(11,29,79,.35) 0%,rgba(11,29,79,.55) 45%,rgba(11,29,79,.95) 100%),url(img/steppers-parade.jpg) center 30%/cover}
+.hero h1{font-size:clamp(48px,8vw,104px);max-width:900px}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{font-size:clamp(18px,2vw,22px);max-width:640px;margin:22px 0 34px;color:#E6ECFF}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+.since{position:absolute;top:110px;right:24px;background:var(--gold);color:var(--navy);font-family:Anton,sans-serif;font-size:20px;padding:10px 18px;border-radius:6px;letter-spacing:1px}
+
+/* stats */
+.stats{background:var(--blue);color:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;padding-top:38px;padding-bottom:38px}
+.stat b{display:block;font-family:Anton,sans-serif;font-size:44px;color:var(--gold);font-weight:400;line-height:1}
+.stat span{font-size:14px;font-weight:600;opacity:.92}
+
+section{padding:100px 0}
+.story{display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:center}
+.story p{color:var(--muted);margin-top:18px}
+.story img{border-radius:18px;box-shadow:0 30px 60px -25px rgba(11,29,79,.45)}
+
+/* quote */
+.quote{background:var(--navy);color:#fff;text-align:center;padding:110px 0;position:relative;overflow:hidden}
+.quote:before{content:"";position:absolute;inset:0;background:url(img/squad-liberty-bell.jpg) center/cover;opacity:.16}
+.quote blockquote{position:relative;font-family:Anton,sans-serif;font-size:clamp(34px,5.4vw,70px);line-height:1.08;text-transform:uppercase;max-width:1000px;margin:0 auto}
+.quote blockquote span{color:var(--gold)}
+.quote cite{position:relative;display:block;margin-top:24px;font-style:normal;font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:14px;color:var(--gold-soft)}
+
+/* programs */
+.programs{background:var(--wash)}
+.head{max-width:720px;margin-bottom:50px}
+.head p{color:var(--muted);margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border-radius:16px;padding:30px;border-top:5px solid var(--blue)}
+.card:nth-child(even){border-top-color:var(--gold)}
+.card .tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:14px}
+.now{background:#DFF5E4;color:#14692B}
+.next{background:#FFF3CC;color:#7A5A00}
+.card h3{font-size:26px;color:var(--navy);margin-bottom:10px}
+.card p{color:var(--muted);font-size:16px}
+
+/* stage / proof */
+.stage{display:grid;grid-template-columns:repeat(12,1fr);gap:14px;margin-top:10px}
+.stage figure{position:relative;border-radius:14px;overflow:hidden;background:#000}
+.stage img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.stage figure:hover img{transform:scale(1.04)}
+.stage figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 14px;color:#fff;font-weight:700;font-size:14px;background:linear-gradient(transparent,rgba(0,0,0,.75))}
+.s1{grid-column:span 7;height:420px}.s2{grid-column:span 5;height:420px}
+.s3{grid-column:span 4;height:300px}.s4{grid-column:span 4;height:300px}.s5{grid-column:span 4;height:300px}
+.s6{grid-column:span 6;height:360px}.s7{grid-column:span 6;height:360px}
+.s8{grid-column:span 3;height:260px}.s9{grid-column:span 3;height:260px}.s10{grid-column:span 3;height:260px}.s11{grid-column:span 3;height:260px}
+
+/* home campaign */
+.home{background:linear-gradient(135deg,var(--blue),var(--navy));color:#fff}
+.home .inner{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.home h2{color:#fff}
+.home h2 span{color:var(--gold)}
+.home p{color:#DCE4FF;margin-top:18px}
+.home ul{list-style:none;margin:26px 0 32px;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+.home li{padding-left:26px;position:relative;font-weight:600}
+.home li:before{content:"";position:absolute;left:0;top:9px;width:12px;height:12px;border-radius:3px;background:var(--gold)}
+.home img{border-radius:18px;border:6px solid rgba(255,255,255,.12)}
+
+/* give */
+.ways{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.way{border:2px solid #E3E8F4;border-radius:18px;padding:34px;display:flex;flex-direction:column}
+.way h3{font-size:30px;color:var(--navy)}
+.way p{color:var(--muted);margin:12px 0 24px;flex:1}
+.check{display:grid;grid-template-columns:1fr 1.1fr;gap:50px;align-items:center;margin-top:70px;background:var(--wash);border-radius:22px;padding:40px}
+.check img{border-radius:14px}
+.check h3{font-size:34px;color:var(--navy)}
+.check p{color:var(--muted);margin-top:12px}
+
+/* contact */
+.contact{background:var(--navy);color:#fff;padding:90px 0}
+.contact .inner{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:center}
+.contact h2{color:#fff}
+.contact p{color:#C9D4F5;margin-top:14px}
+.info{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:30px}
+.info div{padding:12px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.info div:last-child{border:0}
+.info small{display:block;color:var(--gold);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:11px}
+.info a{color:#fff;font-weight:600}
+footer{background:#071233;color:#8D9BC4;font-size:14px;padding:28px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+
+@media(max-width:900px){
+  .links{display:none;position:absolute;top:68px;left:0;right:0;background:var(--navy);flex-direction:column;padding:20px;gap:18px}
+  .links.open{display:flex}
+  .menu{display:block}
+  .stats .wrap{grid-template-columns:repeat(2,1fr)}
+  .story,.home .inner,.contact .inner,.check{grid-template-columns:1fr}
+  .grid,.ways{grid-template-columns:1fr}
+  .stage{grid-template-columns:repeat(2,1fr)}
+  .stage figure{grid-column:span 1 !important;height:220px !important}
+  .stage .s1{grid-column:span 2 !important;height:280px !important}
+  .home ul{grid-template-columns:1fr}
+  section{padding:70px 0}
+  .since{top:84px;font-size:16px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top">THE <span>WISE</span> WAY</a>
+    <button class="menu" aria-label="Menu" onclick="document.querySelector('.links').classList.toggle('open')">&#9776;</button>
+    <div class="links" onclick="this.classList.remove('open')">
+      <a href="#story">Our Story</a>
+      <a href="#programs">Programs</a>
+      <a href="#stage">On Stage</a>
+      <a href="#home">Build Our Home</a>
+      <a class="btn btn-gold" href="#give">Give</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="since">SINCE 1991</div>
+  <div class="wrap">
+    <p class="eyebrow" style="color:var(--gold)">West Philadelphia &middot; 501(c)(3) Nonprofit</p>
+    <h1>The drumline that <em>saves</em> a generation.</h1>
+    <p>The Wise Way is the home of the West Powelton Steppers &amp; Drum Squad. For 35 years, we have used drumming and stepping to give young people discipline, a family to belong to, and a path forward.</p>
+    <div class="ctas">
+      <a class="btn btn-gold" href="#give">Support the Kids</a>
+      <a class="btn btn-line" href="#home">Help Build Our Home</a>
+    </div>
+  </div>
+</header>
+
+<div class="stats">
+  <div class="wrap">
+    <div class="stat"><b>1991</b><span>Founded by Elsie Wise</span></div>
+    <div class="stat"><b>5+</b><span>Ages welcome</span></div>
+    <div class="stat"><b>76ers &amp; Phillies</b><span>Game-day performances</span></div>
+    <div class="stat"><b>West Philly</b><span>Rooted in our neighborhood</span></div>
+  </div>
+</div>
+
+<section id="story">
+  <div class="wrap story">
+    <div>
+      <p class="eyebrow">Our Story</p>
+      <h2>It started with one woman and a block full of kids.</h2>
+      <p>In 1991, Elsie Wise started the West Powelton Steppers &amp; Drum Squad to keep kids off the street and give them something positive to do. She taught them discipline, and she taught them the values that still guide us: education, community and family.</p>
+      <p>Today her grandson, Antoine Mapp, leads the squad. We have performed at Philadelphia 76ers and Phillies events, in parades and at community celebrations across the region. The stage has grown. The mission hasn't.</p>
+      <p>The Wise Way is the nonprofit that carries her vision forward, so every young person who picks up a stick or steps into line has mentors, structure and a future.</p>
+    </div>
+    <img src="img/squad-holiday.jpg" alt="West Powelton Steppers and Drum Squad members together in a building lobby during the holidays" loading="lazy">
+  </div>
+</section>
+
+<div class="quote">
+  <div class="wrap">
+    <blockquote>&ldquo;The streets raised me, but <span>the drumline saved me.</span>&rdquo;</blockquote>
+    <cite>The heart of The Wise Way</cite>
+  </div>
+</div>
+
+<section class="programs" id="programs">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">What We Do</p>
+      <h2>More than a drumline.</h2>
+      <p>The drums bring young people through the door. What happens after that changes their lives. Here is what we do today, and what we are building next.</p>
+    </div>
+    <div class="grid">
+      <div class="card"><span class="tag now">Happening now</span><h3>Drumline &amp; Drill Team</h3><p>Drumming, stepping and performance that teach discipline, teamwork, confidence and leadership.</p></div>
+      <div class="card"><span class="tag now">Happening now</span><h3>Paid Performances</h3><p>Our youth perform at games, parades and events, and older members earn money for their work on stage.</p></div>
+      <div class="card"><span class="tag now">Happening now</span><h3>Community Shows</h3><p>We bring music, energy and pride to neighborhood celebrations, holiday events and parades.</p></div>
+      <div class="card"><span class="tag next">Building next</span><h3>After-School Support</h3><p>A safe place after school with homework help, mentoring, snacks and adults who show up for every kid.</p></div>
+      <div class="card"><span class="tag next">Building next</span><h3>Workforce Pathways</h3><p>Job skills, trades exposure, licenses and entrepreneurship for youth and young adults ready to work.</p></div>
+      <div class="card"><span class="tag next">Building next</span><h3>A Permanent Home</h3><p>A rehearsal hall built to keep the drums inside, so practice never stops for lack of space.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="stage">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">On Stage</p>
+      <h2>From the block to the big stage.</h2>
+      <p>Game days, parades, festivals and holiday celebrations. Wherever we go, our kids bring the house down.</p>
+    </div>
+    <div class="stage">
+      <figure class="s1"><img src="img/squad-liberty-bell.jpg" alt="The squad with drums and a Liberty Bell bass drum" loading="lazy"><figcaption>The whole squad, ready to roll</figcaption></figure>
+      <figure class="s2"><img src="img/phillies-plaza.jpg" alt="Steppers and drummers in Phillies gear performing at the ballpark" loading="lazy"><figcaption>Holiday performance at the Phillies ballpark</figcaption></figure>
+      <figure class="s3"><img src="img/sixers-court.jpg" alt="The drumline performing on the 76ers home court" loading="lazy"><figcaption>Center court with the 76ers</figcaption></figure>
+      <figure class="s4"><img src="img/allentown-street.jpg" alt="Steppers performing in the street at a festival in Allentown" loading="lazy"><figcaption>Stepping through Allentown</figcaption></figure>
+      <figure class="s5"><img src="img/tree-lighting.jpg" alt="Performance at a community holiday tree lighting" loading="lazy"><figcaption>Community tree lighting</figcaption></figure>
+      <figure class="s6"><img src="img/braid-mill.jpg" alt="Squad members celebrating together at Braid Mill" loading="lazy"><figcaption>Celebrating at Braid Mill</figcaption></figure>
+      <figure class="s7"><img src="img/santa-parade.jpg" alt="The squad with Santa at a night holiday parade" loading="lazy"><figcaption>Holiday parade with Santa</figcaption></figure>
+      <figure class="s8"><img src="img/storefront-show.jpg" alt="Steppers performing outside a row of shops" loading="lazy"><figcaption>Bringing energy to Main Street</figcaption></figure>
+      <figure class="s9"><img src="img/summer-festival.jpg" alt="Young drummers posing at a summer festival" loading="lazy"><figcaption>Summer festival season</figcaption></figure>
+      <figure class="s10"><img src="img/night-drummers.jpg" alt="Drummers performing at night" loading="lazy"><figcaption>Drums at night</figcaption></figure>
+      <figure class="s11"><img src="img/holiday-market.jpg" alt="Steppers at a holiday market" loading="lazy"><figcaption>Holiday market crowd</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="home" id="home">
+  <div class="wrap inner">
+    <div>
+      <p class="eyebrow" style="color:var(--gold)">The Wise Way Home Campaign</p>
+      <h2>35 years without a home. <span>Let&rsquo;s build one.</span></h2>
+      <p>Our practice space has always been borrowed, and the school where we rehearse now is closing. When we lose a space, we lose kids who wanted to join. A permanent home changes that.</p>
+      <p>We are raising funds for a West Philadelphia youth and workforce hub with a soundproofed rehearsal hall at its heart.</p>
+      <ul>
+        <li>A safe place after school</li>
+        <li>A soundproof rehearsal hall</li>
+        <li>Homework help &amp; mentoring</li>
+        <li>Job and trade training</li>
+        <li>Community events</li>
+        <li>Room to grow the squad</li>
+      </ul>
+      <a class="btn btn-gold" href="mailto:westpowelton@gmail.com?subject=I%20want%20to%20help%20build%20The%20Wise%20Way%20home">I Want to Help Build It</a>
+    </div>
+    <img src="img/drumline-street.jpg" alt="The drumline marching down a street" loading="lazy" style="max-height:620px;width:auto;margin:0 auto">
+  </div>
+</section>
+
+<section id="give">
+  <div class="wrap">
+    <div class="head">
+      <p class="eyebrow">Get Involved</p>
+      <h2>Three ways to stand with our kids.</h2>
+    </div>
+    <div class="ways">
+      <div class="way"><h3>Give</h3><p>Your gift buys instruments and uniforms, pays youth stipends and helps us build a permanent home. The Wise Way is a 501(c)(3) nonprofit.</p><a class="btn btn-blue" href="mailto:westpowelton@gmail.com?subject=I%20want%20to%20donate%20to%20The%20Wise%20Way">Make a Gift</a></div>
+      <div class="way"><h3>Sponsor</h3><p>Companies and organizations can sponsor a season, the van, a room in our new home, or a community show.</p><a class="btn btn-blue" href="mailto:westpowelton@gmail.com?subject=Sponsorship%20for%20The%20Wise%20Way">Become a Sponsor</a></div>
+      <div class="way"><h3>Book Us</h3><p>Want the West Powelton Steppers &amp; Drum Squad at your game, parade, festival or event? Book a performance.</p><a class="btn btn-blue" href="https://westpoweltondrummers.com" target="_blank" rel="noopener">Book a Performance</a></div>
+    </div>
+    <div class="check">
+      <img src="img/beyond-ceilings-check.jpg" alt="Squad members holding a $500 check from Beyond Ceilings" loading="lazy">
+      <div>
+        <p class="eyebrow">Thank You</p>
+        <h3>Every gift moves us forward.</h3>
+        <p>Thank you to Beyond Ceilings for investing $500 in our kids, for lifting the community and carrying the legacy. Your name could be next.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap inner">
+    <div>
+      <p class="eyebrow" style="color:var(--gold)">Contact</p>
+      <h2>Let&rsquo;s talk.</h2>
+      <p>Parents, partners, sponsors and neighbors: reach out to us anytime. Want your child to join the squad? Email us and we&rsquo;ll get you the details.</p>
+    </div>
+    <div class="info">
+      <div><small>Email</small><a href="mailto:westpowelton@gmail.com">westpowelton@gmail.com</a></div>
+      <div><small>Mail</small>632 N May Place, Philadelphia, PA 19139</div>
+      <div><small>Performances</small><a href="https://westpoweltondrummers.com" target="_blank" rel="noopener">westpoweltondrummers.com</a></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 The Wise Way (Wise Way Organization), a 501(c)(3) nonprofit.</span>
+    <span>Home of the West Powelton Steppers &amp; Drum Squad</span>
+  </div>
+</footer>
+
+</body>
+</html>
